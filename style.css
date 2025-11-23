@@ -1,0 +1,616 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap'); /* Importa a fonte 'Quicksand' do Google Fonts para ser usada na página. */
+
+* {
+    box-sizing: border-box; /* Define como a largura e altura totais de um elemento são calculadas, incluindo padding e bordas. */
+}
+
+:root {
+    --primary-color: #e50914; /* Vermelho Netflix */
+    --secondary-color: #ffffff; /* Texto branco */
+    --tertiary-color: #b3b3b3; /* Cinza leve para descrições */
+    --bg-color: #0d0d0d; /* Fundo escuro */
+}
+
+
+body {
+    margin: 0; /* Remove a margem externa padrão do elemento <body>. */
+    background: var(--bg-color); /* Aplica a cor de fundo definida na variável --bg-color. */
+    color: var(--tertiary-color); /* Define a cor padrão do texto usando a variável --secondary-color. */
+    font-family: "Quicksand", sans-serif; /* Define a fonte principal como 'Quicksand' e uma fonte sans-serif como alternativa. */
+}
+
+/* HEADER CENTRALIZADO */
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 0 10px;
+  gap: 10px;
+}
+
+
+/* LOGO */
+.logo img {
+    width: 260px;    /* ajuste o tamanho da logo aqui */
+    height: auto;
+}
+
+/* MENU */
+.menu {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  margin-top: 5px;
+}
+
+.menu a, .dropbtn {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 4px 10px;
+  transition: .3s ease;
+  background: none;
+  border: none;
+}
+/* EFEITO HOVER VERMELHO COM BRILHO */
+.menu a:hover, .dropbtn:hover {
+  color: #e50914;
+  text-shadow: 0 0 6px #e50914, 0 0 12px #b8060d;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background: rgba(0, 0, 0, 0.97);
+  padding: 15px 20px;
+  border-radius: 6px;
+  top: 32px;
+  left: -50%;
+  width: 350px;
+  columns: 2;
+  box-shadow: 0px 3px 12px rgba(0,0,0,0.6);
+  z-index: 200;
+}
+
+.dropdown-content a {
+  display: block;
+  padding: 6px 0;
+  color: #eee;
+  transition: .3s;
+}
+
+.dropdown-content a:hover {
+  color: #e50914;
+  text-shadow: 0 0 6px #e50914;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+
+header h1 {
+    font-size: 1.5rem; /* Define o tamanho da fonte para o título principal. */
+    margin: 0; /* Remove qualquer margem externa do título. */
+    font-weight: 500; /* Define o peso da fonte como médio. */
+    white-space: nowrap; /* Impede que o texto do título quebre em várias linhas. */
+}
+
+div input {
+    padding: 0.375rem 0.75rem; /* Define o espaçamento interno do campo de texto. */
+    border-radius: 1rem; /* Arredonda os cantos do campo de texto. */
+    border: 1px solid var(--tertiary-color); /* Define uma borda com 1px de espessura e cor terciária. */
+    background: var(--bg-color); /* Define a cor de fundo do campo de texto. */
+    font-family: inherit; /* Faz o campo de texto herdar a fonte do seu elemento pai. */
+    font-size: 1.5rem; /* Define o tamanho da fonte do texto digitado. */
+    transition: all 0.2s ease; /* Adiciona uma animação suave de 0.2s para todas as propriedades que mudam. */
+    width: 30rem; /* Define a largura do campo de texto. */
+    color: var(--secondary-color); /* Define a cor do texto que o usuário digita. */
+    margin-right: .5rem; /* Adiciona uma margem à direita do campo de texto. */
+}
+
+div input::placeholder {
+    font-size: 1.2rem; /* Define o tamanho da fonte para o texto de placeholder. */
+    font-weight: 300; /* Define o peso da fonte do placeholder como leve. */
+    color: var(--tertiary-color); /* Define a cor do texto do placeholder. */
+}
+
+div input:focus {
+    outline: none; /* Remove a linha de contorno padrão que o navegador adiciona ao focar. */
+    border-color: var(--bg-color); /* Muda a cor da borda quando o campo está em foco. */
+    box-shadow: 0 0 0 0.1rem var(--tertiary-color); /* Adiciona uma sombra externa para dar um destaque visual no foco. */
+}
+
+#botao-busca {
+    padding: 1rem 2rem; /* Define o espaçamento interno do botão. */
+    border-radius: 1rem; /* Arredonda os cantos do botão. */
+    border: none; /* Remove a borda padrão do botão. */
+    cursor: pointer; /* Transforma o cursor do mouse em uma "mãozinha" ao passar sobre o botão. */
+    font-family: inherit; /* Faz o botão herdar a fonte do seu elemento pai. */
+    font-weight: 500; /* Define o peso da fonte como médio. */
+    font-size: 1rem; /* Define o tamanho da fonte do texto do botão. */
+    white-space: nowrap; /* Impede que o texto do botão quebre em várias linhas. */
+    transition: background-color 0.2s ease, color 0.2s ease; /* Anima suavemente a mudança de cor de fundo e de texto. */
+    background-color: var(--bg-color); /* Define a cor de fundo do botão. */
+    color: var(--secondary-color); /* Define a cor do texto do botão. */
+    border: 1px solid var(--bg-color); /* Adiciona uma borda sutil ao botão. */
+}
+
+#botao-busca:hover {
+    background-color: var(--primary-color); /* Muda a cor de fundo quando o mouse está sobre o botão. */
+    color: var(--bg-color); /* Muda a cor do texto quando o mouse está sobre o botão. */
+    box-shadow: 0 0 0 0.1rem var(--primary-color); /* Adiciona uma sombra externa para destaque no hover. */
+}
+
+#botao-busca:active {
+    transform: scale(0.98); /* Diminui levemente o tamanho do botão quando ele é clicado, dando feedback visual. */
+}
+
+main {
+    overflow-y: scroll; /* Adiciona uma barra de rolagem vertical se o conteúdo interno for maior que a altura do 'main'. */
+    max-width: 80rem; /* Define a largura máxima para o conteúdo principal. */
+    margin: 0 auto; /* Centraliza o 'main' na horizontal, aplicando margens automáticas nas laterais. */
+    margin-top: 2rem; /* Adiciona uma margem no topo do 'main'. */
+    height: calc(100vh - 10rem - 4rem); /* Calcula a altura do 'main' para ocupar o espaço restante da tela (altura da viewport - altura do header - altura do footer). */
+}
+
+article {
+    background: none; /* Garante que o artigo não tenha cor de fundo. */
+    border-radius: 0; /* Remove qualquer arredondamento de borda. */
+    padding: 0; /* Reseta o espaçamento interno. */
+    padding: 0 1rem; /* Adiciona espaçamento interno horizontal de 1rem. */
+    margin-bottom: 1.25rem; /* Adiciona uma margem na parte inferior do artigo. */
+    box-shadow: none; /* Remove qualquer sombra do artigo. */
+    transition: background-color 0.3s ease, border-bottom-color 0.3s ease; /* Anima suavemente a mudança de cor de fundo e da borda inferior. */
+    border-bottom: 1px solid var(--bg-color); /* Adiciona uma linha separadora na parte inferior do artigo. */
+    padding-bottom: 1.5rem; /* Adiciona espaçamento interno na parte inferior do artigo. */
+}
+
+article:hover {
+    transform: scale(1.01); /* Aumenta levemente o tamanho do artigo quando o mouse está sobre ele. */
+    cursor: pointer; /* Transforma o cursor do mouse em uma "mãozinha" para indicar que é clicável. */
+}
+
+article h2 {
+    margin-top: 0; /* Remove a margem do topo do título do artigo. */
+    font-weight: 600; /* Define o peso da fonte como semi-negrito. */
+    font-size: 1.6rem; /* Define o tamanho da fonte do título do artigo. */
+    border-bottom: none; /* Garante que não haja borda inferior no título. */
+    padding-bottom: 0; /* Remove o espaçamento interno inferior. */
+    margin-bottom: 0.25rem; /* Adiciona uma pequena margem inferior. */
+    color: var(--primary-color); /* Define a cor do texto do título usando a cor primária. */
+}
+
+article p {
+    margin: 0.5rem 0; /* Define margens verticais de 0.5rem e remove as horizontais. */
+    line-height: 1.6; /* Aumenta o espaçamento entre as linhas do parágrafo para melhor legibilidade. */
+    font-size: 1rem; /* Define o tamanho da fonte do parágrafo. */
+    margin-bottom: 0.5rem; /* Adiciona uma margem na parte inferior do parágrafo. */
+    color: var(--secondary-color); /* Define a cor do texto do parágrafo. */
+}
+
+article p strong {
+    color: var(--tertiary-color); /* Define a cor para o texto em negrito (<strong>) dentro de um parágrafo. */
+    font-weight: 400; /* Define o peso da fonte como normal (sobrescreve o negrito padrão). */
+}
+
+article a {
+    color: var(--primary-color); /* Define a cor dos links dentro do artigo. */
+    text-decoration: none; /* Remove a linha sublinhada padrão dos links. */
+    font-weight: 200; /* Define o peso da fonte como extra-leve. */
+}
+
+article a:hover {
+    text-decoration: underline; /* Adiciona um sublinhado quando o mouse passa sobre o link. */
+}
+
+footer.footer {
+  background: #0a0a0a;
+  padding: 40px 15px;
+  text-align: center;
+  color: #bbb;
+  margin-top: 50px;
+}
+
+.footer-logo img {
+  width: 150px;
+  filter: brightness(0) invert(1);
+  margin-bottom: 15px;
+}
+
+/* LINKS DO FOOTER */
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 15px;
+}
+
+.footer-links a {
+  color: #bbb;
+  font-size: 14px;
+  text-decoration: none;  /* sem sublinhado */
+  transition: color .3s ease;  /* animação suave */
+}
+
+/* HOVER VERMELHO */
+.footer-links a:hover {
+  color: #e50914;
+}
+
+.footer-copy {
+  font-size: 13px;
+  color: #777;
+}
+
+@media (max-width: 768px) {
+    header { /* Inicia um bloco de regras que se aplicam apenas em telas com largura máxima de 768px (tablets, celulares em modo paisagem). */
+        flex-direction: column; /* Empilha os itens do cabeçalho verticalmente. */
+        padding: 1rem; /* Reduz o espaçamento interno do cabeçalho. */
+    }
+
+    header h1 { /* Estiliza o h1 dentro do cabeçalho em telas menores. */
+        text-align: center; /* Centraliza o texto do título. */
+        margin-bottom: 1rem; /* Adiciona uma margem inferior para separar do campo de busca. */
+    }
+
+    div input { /* Estiliza o campo de busca em telas menores. */
+        width: 90vw; /* Define a largura como 90% da largura da tela (viewport width). */
+        font-size: 1.2rem; /* Reduz o tamanho da fonte do campo de busca. */
+    }
+
+    main { /* Estiliza a área de conteúdo principal em telas menores. */
+        padding: 0 1rem; /* Adiciona espaçamento interno nas laterais. */
+    }
+
+    article:hover { /* Estiliza o estado 'hover' do artigo em telas menores. */
+        transform: none; /* Remove o efeito de zoom ao passar o mouse para melhorar a experiência em dispositivos de toque. */
+    }
+}
+
+@media (max-width: 480px) {
+    header h1 { /* Inicia um bloco de regras para telas com largura máxima de 480px (celulares em modo retrato). */
+        font-size: 1rem; /* Reduz ainda mais o tamanho da fonte do título. */
+        max-width: 70%; /* Limita a largura máxima do título. */
+        word-wrap: break-word; /* Permite que palavras longas quebrem para a próxima linha para evitar overflow. */
+    }
+
+    div input, /* Seleciona o input e... */
+    div input::placeholder {
+        font-size: 1rem; /* ...seu placeholder para reduzir o tamanho da fonte. */
+    }
+
+    article h2 { /* Estiliza o título do artigo em telas muito pequenas. */
+        font-size: 1.3rem; /* Reduz o tamanho da fonte do título do artigo. */
+    }
+
+    div { /* Estiliza a div que contém o input e o botão no cabeçalho. */
+        display: flex; /* Ativa o layout flexbox. */
+        align-items: center; /* Centraliza os itens na vertical. */
+        justify-content: center; /* Centraliza os itens na horizontal. */
+        flex-direction: column; /* Empilha o input e o botão verticalmente. */
+        gap: 0.5rem; /* Adiciona um pequeno espaço entre o input e o botão. */
+    }
+
+    .footer { /* Estiliza o rodapé em telas muito pequenas. */
+        display: none; /* Oculta completamente o rodapé para economizar espaço. */
+    }
+
+    button { /* Estiliza o botão de busca em telas muito pequenas. */
+        margin-top: 1rem; /* Adiciona uma margem no topo do botão. */
+    }
+}
+
+/* ====== SESSÃO ====== */
+.sessao-titulo {
+    color: var(--primary-color);
+    font-size: 1.7rem;
+    margin-left: 1rem;
+    margin-top: 2rem;
+}
+
+/* ====== CARROSSEL ====== */
+.carrossel {
+    /* ... (mantém o resto) ... */
+    display: flex;
+    align-items: center;
+    /* Removido, será adicionado ao track */
+    position: relative;
+    margin-top: 30px;
+   padding: 0  40px;
+}
+
+.carrossel-container {
+width: 100%;
+}
+
+.carrossel-track {
+    display: flex;
+    flex-wrap: nowrap;
+    /* ESSENCIAL: Adicione o espaçamento entre os itens aqui */
+    gap: 10px; 
+    /* width: max-content; pode ser mantido ou removido, mas o JS vai sobrescrever */
+    transition: transform 0.8s ease-in-out;
+    padding-left: 0;
+}
+
+.carrossel-track img {
+    /* Remova margin-right e use flex-basis para definir a largura */
+    flex: 0 0 250px; /* Largura base fixa do item (Exemplo: 250px) */
+    width: 250px; /* Defina a largura aqui */
+    height: 350px;
+    object-fit: cover;
+    
+}
+
+
+.card-container {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+gap: 20px;
+justify-items: center;
+padding: 20px 0;
+}
+
+.card-container img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.prev, .next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.4);
+  color: #ffd700;
+  border: none;
+  font-size: 24px;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 50%;
+  z-index: 10;
+  transition: background 0.3s;
+}
+
+.prev { left: 0px; }
+.next { right: 0px; }
+
+.prev:hover, .next:hover {
+  background-color: rgba(212, 175, 55, 0.8); /* dourado translúcido */
+}
+
+/* ======== CONTAINER ======== */
+main {
+  background-color: #0d0d0d; /* fundo escuro */
+  padding: 40px 0;
+}
+
+/* ======== GALERIA ======== */
+.galeria {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 25px;
+  padding: 20px;
+  flex-wrap: nowrap;
+}
+
+/* ======== CARD ======== */
+.card {
+  width: 260px;
+  height: 380px;
+  background-color: transparent; /* Mude para transparente, se quiser o fundo preto total */
+  border-radius: 14px;
+  /* CRÍTICO: Mude de 'hidden' para 'visible' para que o zoom não seja cortado */
+  overflow: visible; 
+  position: relative;
+  cursor: pointer;
+  /* A transição principal fica no card inteiro para mover imagem e texto */
+  transition: all 0.4s ease;
+}
+
+/* Efeito de destaque no hover */
+.card:hover {
+  /* 1. Zoom (Cresce o card inteiro) */
+  transform: scale(1.15); /* Aumente o zoom (1.15 = 15%) */
+  
+  /* 2. Camada Superior: IMPEDE que o card vizinho o cubra */
+  z-index: 10; 
+  
+  /* 3. Destaque */
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.7); /* Glow mais claro e forte */
+}
+/* ======== IMAGEM ======== */
+.card img {
+  width: 100%; /* A imagem preenche a largura do .card (260px) */
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: all 0.4s ease; /* Transição na imagem para que ela se mova suavemente */
+}
+
+.card:hover img {
+    opacity: 1; /* Mantenha opacidade total para o efeito da referência */
+    /* REMOVA: transform: scale(1.08); - Isso já está no .card:hover */
+    /* REMOVA: box-shadow: 0 0 25px rgba(255, 255, 255, 0.5); - Isso já está no .card:hover */
+}
+
+/* ======== TEXTO SOBREPOSTO ======== */
+.card h3,
+.card p {
+  position: absolute;
+  left: 15px;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  color: #ffffff;
+}
+
+.card:hover h3,
+.card:hover p {
+  opacity: 1;
+}
+
+/* Título */
+.card h3 {
+  top: 1px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/* Descrição */
+.card p {
+  bottom: 15px;
+  font-size: 12px;
+  width: 90%;
+  color: #ffffff;
+  line-height: 1.3em;
+  font-family: arial, sans-serif;
+}
+
+/* ======== SEÇÃO DOS FILMES ======== */
+.galeria {
+  /* ... (mantido) ... */
+  /* Adicione padding lateral/vertical para que o zoom do card não encoste nas bordas da tela */
+  padding: 50px 40px; 
+}
+
+
+.galeria .card img:hover {
+  transform: scale(1.06);
+  box-shadow: 0 0 15px rgb(255, 255, 255);
+}
+
+.galeria:hover > .card:not(:hover) {
+    /* Os vizinhos diminuem de tamanho */
+    transform: scale(.9); 
+    transition: transform 0.4s ease; /* Transição para suavizar a diminuição */
+}
+.galeria:hover > .card:not(:hover) img {
+    /* Escurece, remove a cor e desfoca a imagem vizinha */
+    filter: brightness(0.4) saturate(0) blur(5px); 
+    transition: filter 0.4s ease;
+}
+.galeria:hover > .card:not(:hover) h3,
+.galeria:hover > .card:not(:hover) p {
+    opacity: 0;
+}
+/* ======== FUNDO COM IMAGEM ======== */
+.featured {
+  position: relative;
+  height: 78vh;
+  background-size: cover;
+  background-position: center;
+  border-bottom: 3px solid #111;
+  display: flex;
+  align-items: center;
+  padding-left: 90px;
+}
+
+/* ======== CAIXA DE INFORMAÇÕES ======== */
+.info-box {
+  max-width: 400px;
+  color: #ffffff;
+  backdrop-filter: blur(5px);
+  padding: 20px;
+  border-left: 3px solid #e50914;
+}
+
+.info-box h1 {
+  font-size: 38px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.info-box p {
+  font-size: 15px;
+  margin-bottom: 20px;
+  line-height: 22px;
+}
+
+.info-box .metadata span {
+  margin-right: 10px;
+  font-weight: bold;
+  color: #ff4343;
+}
+
+/* ======== BOTÕES ======== */
+.btn-watch, .btn-mylist {
+  padding: 10px 18px;
+  border-radius: 6px;
+  margin-right: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  border: none;
+  transition: .3s;
+}
+
+.btn-watch {
+  background: #e50914;
+  color: #fff;
+}
+
+.btn-mylist {
+  background: #fff;
+  color: #000;
+}
+
+.btn-watch:hover, .btn-mylist:hover {
+  opacity: .8;
+}
+
+.busca-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.input-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* distância entre input e botão */
+}
+
+#searchBar {
+    width: 300px;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 40px;
+    background: #222;
+    color: white;
+    outline: none;
+    font-size: 16px;
+}
+
+#searchBar::placeholder {
+    color: #aaa;
+}
+
+#botao-busca {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 50%;
+    background: #e50914; /* Netflix */
+    color: white;
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+#botao-busca:hover {
+    transform: scale(1.1);
+    background: #b00710;
+}
+
+
+

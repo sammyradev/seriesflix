@@ -1,0 +1,75 @@
+{
+  "carrosseis": [
+    {
+      "categoria": "Lançamentos",
+      "itens": [
+        {"titulo": "invocacao", "imagem": "img/invocacao.jpg"},
+        {"titulo": "truque", "imagem": "img/truque.jpg"},
+        {"titulo": "zootopia", "imagem": "img/zootopia.jpg"},
+        {"titulo": "telefone", "imagem": "img/telefone.jpg"},
+        {"titulo": "sang", "imagem": "img/sang.jpg"},
+        {"titulo": "osobrevivente", "imagem": "img/osobrevivente.jpg"},
+        {"titulo": "anime", "imagem": "img/anime.jpg"},
+        {"titulo": "wicked", "imagem": "img/wicked.jpg"},
+        {"titulo": "mae", "imagem": "img/mae.jpg"},
+        {"titulo": "avatar", "imagem": "img/avatar.jpg"},
+        {"titulo": "five", "imagem": "img/five.jpg"}
+      ]
+    },
+    {
+      "categoria": "Drama",
+      "itens": [
+        {"titulo": "dexter", "imagem": "img/dexter.jpg"},
+        {"titulo": "dono", "imagem": "img/dono.jpg"},
+        {"titulo": "sobrenatural", "imagem": "img/sobrenatural.jpg"},
+        {"titulo": "suits", "imagem": "img/suits.jpg"},
+        {"titulo": "thelast", "imagem": "img/thelast.jpg"},
+        {"titulo": "tremebe", "imagem": "img/tremebe.jpg"},
+        {"titulo": "tvd", "imagem": "img/tvd.jpg"},
+        {"titulo": "you", "imagem": "img/you.jpg"}
+      ]
+    },
+    {
+      "categoria": "Romance",
+      "itens": [
+        {"titulo": "brindton", "imagem": "img/brindton.jpg"},
+        {"titulo": "family", "imagem": "img/family.jpg"},
+        {"titulo": "friends", "imagem": "img/friends.jpg"},
+        {"titulo": "kim", "imagem": "img/kim.jpg"},
+        {"titulo": "dorama", "imagem": "img/dorama.jpg"},
+        {"titulo": "verao", "imagem": "img/verao.jpg"},
+        {"titulo": "kitty", "imagem": "img/kitty.jpg"},
+        {"titulo": "umdia", "imagem": "img/umdia.jpg"},
+        {"titulo": "love", "imagem": "img/love.jpg"}
+      ]
+    },
+    {
+      "categoria": "Terror",
+      "itens": [
+        {"titulo": "eusei", "imagem": "img/eusei.jpg"},
+        {"titulo": "sabrina", "imagem": "img/sabrina.jpg"},
+        {"titulo": "it", "imagem": "img/it.jpg"},
+        {"titulo": "maldicao", "imagem": "img/maldicao.jpg"},
+        {"titulo": "missa", "imagem": "img/missa.jpg"},
+        {"titulo": "vi", "imagem": "img/vi.jpg"},
+        {"titulo": "king", "imagem": "img/king.jpg"},
+        {"titulo": "horrorstory", "imagem": "img/horrorstory.jpg"},
+        {"titulo": "club", "imagem": "img/club.jpg"}
+      ]
+    },
+    {
+      "categoria": "Ficção Científica",
+      "itens": [
+        {"titulo": "3corpos", "imagem": "img/3corpos.jpg"},
+        {"titulo": "4400", "imagem": "img/4400.jpg"},
+        {"titulo": "apocalipse", "imagem": "img/apocalipse.jpg"},
+        {"titulo": "duna", "imagem": "img/duna.jpg"},
+        {"titulo": "halo", "imagem": "img/halo.jpg"},
+        {"titulo": "outravida", "imagem": "img/outravida.jpg"},
+        {"titulo": "perdidos", "imagem": "img/perdidos.jpg"},
+        {"titulo": "alien", "imagem": "img/alien.jpg"},
+        {"titulo": "brea", "imagem": "img/brea.jpg"}
+      ]
+    }
+  ]
+}
